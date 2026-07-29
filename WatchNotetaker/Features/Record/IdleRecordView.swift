@@ -161,7 +161,7 @@ struct RecordingControls: View {
                         .foregroundStyle(WatchColors.ink)
                         .frame(width: 57, height: 57)
                         .background {
-                            if #available(watchOS 26.0, *) {
+                            if #available(watchOS 26.0, iOS 26.0, *) {
                                 Circle()
                                     .fill(WatchColors.cream)
                                     .glassEffect(.regular.interactive(), in: .circle)

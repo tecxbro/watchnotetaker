@@ -58,7 +58,7 @@ struct GlassRecordButton: View {
                     .scaleEffect(isStarting && !reduceMotion ? 1.06 : 1.0)
 
                 // Cream glass outer surface
-                if #available(watchOS 26.0, *) {
+                if #available(watchOS 26.0, iOS 26.0, *) {
                     Circle()
                         .fill(WatchColors.idleRecordOuter)
                         .frame(width: WatchSpacing.recordHaloSize, height: WatchSpacing.recordHaloSize)

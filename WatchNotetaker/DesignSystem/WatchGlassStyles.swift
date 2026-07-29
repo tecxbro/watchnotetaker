@@ -11,7 +11,7 @@ enum WatchMotion {
 enum WatchGlassStyles {
     @ViewBuilder
     static func recordHalo<Content: View>(@ViewBuilder content: () -> Content) -> some View {
-        if #available(watchOS 26.0, *) {
+        if #available(watchOS 26.0, iOS 26.0, *) {
             content()
                 .glassEffect(.regular.tint(WatchColors.glassTint).interactive(), in: .circle)
         } else {
