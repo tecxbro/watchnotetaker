@@ -8,11 +8,11 @@
       runPostActionsOnFailure = "NO">
       <BuildActionEntries>
          <BuildActionEntry
-            buildForTesting = "YES"
-            buildForRunning = "YES"
-            buildForProfiling = "YES"
-            buildForArchiving = "YES"
-            buildForAnalyzing = "YES">
+            buildForTesting = "NO"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "A6FA1EF8665A763CB46CC218"
@@ -46,9 +46,9 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "A6FA1EF8665A763CB46CC218"
-            BuildableName = "WatchNotetaker.app"
-            BlueprintName = "WatchNotetaker"
+            BlueprintIdentifier = "5E82F4CC74708DB9131CBEF7"
+            BuildableName = "WatchNotetakerWatchApp.app"
+            BlueprintName = "WatchNotetakerWatchApp"
             ReferencedContainer = "container:WatchNotetaker.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
@@ -82,9 +82,9 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "A6FA1EF8665A763CB46CC218"
-            BuildableName = "WatchNotetaker.app"
-            BlueprintName = "WatchNotetaker"
+            BlueprintIdentifier = "5E82F4CC74708DB9131CBEF7"
+            BuildableName = "WatchNotetakerWatchApp.app"
+            BlueprintName = "WatchNotetakerWatchApp"
             ReferencedContainer = "container:WatchNotetaker.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
@@ -101,9 +101,9 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "A6FA1EF8665A763CB46CC218"
-            BuildableName = "WatchNotetaker.app"
-            BlueprintName = "WatchNotetaker"
+            BlueprintIdentifier = "5E82F4CC74708DB9131CBEF7"
+            BuildableName = "WatchNotetakerWatchApp.app"
+            BlueprintName = "WatchNotetakerWatchApp"
             ReferencedContainer = "container:WatchNotetaker.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
